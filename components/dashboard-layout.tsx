@@ -117,7 +117,7 @@ export function DashboardLayout({
               <TrendingUp className="h-5 w-5 text-primary-foreground" />
             </div>
             <span className="text-lg font-semibold text-foreground">
-              Irresistible
+              Irressitables
             </span>
           </Link>
         </div>
@@ -175,7 +175,7 @@ export function DashboardLayout({
             <TrendingUp className="h-4 w-4 text-primary-foreground" />
           </div>
           <span className="text-lg font-semibold text-foreground">
-            Irresistible
+            Irressitables
           </span>
         </Link>
         <div className="flex items-center gap-2">

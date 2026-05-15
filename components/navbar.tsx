@@ -83,7 +83,7 @@ export function Navbar() {
             <TrendingUp className="w-5 h-5 text-primary-foreground" />
           </div>
           <span className="text-lg font-semibold text-foreground">
-            Irresistible
+            Irressitables
           </span>
         </Link>
 

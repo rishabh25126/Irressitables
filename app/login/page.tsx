@@ -110,7 +110,7 @@ export default function LoginPage() {
               <TrendingUp className="w-5 h-5 text-primary-foreground" />
             </div>
             <span className="text-xl font-semibold text-foreground">
-              Irresistible
+              Irressitables
             </span>
           </Link>
         </div>
@@ -128,7 +128,7 @@ export default function LoginPage() {
         <div className="relative">
           <div className="gradient-card rounded-xl border border-border p-6 max-w-sm">
             <p className="text-muted-foreground italic mb-4">
-              &ldquo;Irresistible has transformed how I manage my business
+              &ldquo;Irressitables has transformed how I manage my business
               investments. The data room access and real-time updates are
               invaluable.&rdquo;
             </p>
@@ -155,7 +155,7 @@ export default function LoginPage() {
                 <TrendingUp className="w-5 h-5 text-primary-foreground" />
               </div>
               <span className="text-xl font-semibold text-foreground">
-                Irresistible
+                Irressitables
               </span>
             </Link>
           </div>

@@ -27,7 +27,7 @@ export function Footer() {
                 <TrendingUp className="w-5 h-5 text-primary-foreground" />
               </div>
               <span className="text-lg font-semibold text-foreground">
-                Irresistible
+                Irressitables
               </span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-sm mb-6">
@@ -102,7 +102,7 @@ export function Footer() {
         <div className="mt-12 pt-8 border-t border-border">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-xs text-muted-foreground">
-              © {new Date().getFullYear()} Irresistible. All rights reserved.
+              © {new Date().getFullYear()} Irressitables. All rights reserved.
             </p>
             <p className="text-xs text-muted-foreground text-center md:text-right max-w-md">
               Investment involves risk. Past performance is not indicative of

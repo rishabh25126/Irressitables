@@ -62,7 +62,7 @@ export default function HomePage() {
                 className="text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0 mb-8 text-pretty"
               >
                 Discover compelling businesses, review curated operating data,
-                and back ventures built for durable growth. Irresistible brings
+                and back ventures built for durable growth. Irressitables brings
                 premium deal flow into one place.
               </motion.p>
               <motion.div

@@ -16,7 +16,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "Irresistible | Where Businesses Meet Capital",
+  title: "Irressitables | Where Businesses Meet Capital",
   description:
     "A premium platform connecting investment-ready businesses with investors. Discover opportunities, track portfolios, and manage deal flow.",
   generator: "v0.app",
@@ -58,7 +58,7 @@ export default function RootLayout({
             <AuthBootstrap />
             <ThemeProvider
               attribute="class"
-              storageKey="irresistible-theme"
+              storageKey="irressitables-theme"
               defaultTheme="light"
               enableSystem={false}
               disableTransitionOnChange

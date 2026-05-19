@@ -12,6 +12,11 @@ export async function fetchManageableBusiness(id: string) {
   return res.data.data
 }
 
+export async function fetchAccessibleBusiness(slug: string) {
+  const res = await api.get(`/businesses/access/${slug}`)
+  return res.data.data
+}
+
 export async function fetchAdminUsers(role: "all" | "investor" | "owner") {
   const res = await api.get(`/admin/users?role=${role}`)
   return res.data.data
